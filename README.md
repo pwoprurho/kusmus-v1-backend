@@ -1,77 +1,137 @@
-# Kusmus AI — Sovereign Intelligence Infrastructure
+# Kusmus AI — Applied AI & Intelligent Systems
 
-The Kusmus AI platform is a high-density, sovereign intelligence ecosystem designed for enterprise-grade AI orchestration. It features a hybrid-agent architecture, secure telemetry, and managed LLM nodes, allowing clients to maintain full data sovereignty while leveraging cutting-edge frontier models.
+**Building practical AI systems that help people investigate information, understand complex documents and make better-informed decisions.**
 
-## 🚀 Key Features
+Kusmus AI is an applied AI engineering initiative within **Kusmus Communications Nigeria Limited**. This repository contains selected backend work supporting AI-powered research, document intelligence and market-information workflows.
 
-*   **Sovereign Node Orchestration**: Provision and manage dedicated LLM instances (vLLM/Ollama) on private GPU infrastructure (RunPod/On-Prem).
-*   **Neutral Sandbox**: A secure testing environment for AI agents with real-time telemetry and threat-aware monitoring.
-*   **Multi-Agent Intelligence**: Specialized personas (Tax Agent, Market Sentinel, STEM Physics) collaborating via a unified WebSocket-driven terminal.
-*   **Hybrid RAG/Analysis**: High-fidelity retrieval and analysis pipelines for complex document structures and live market data.
-*   **Security-First Foundation**: Hardened with Flask-Talisman (CSP/HSTS), CSRF protection, and cryptographically signed audit trails.
+The projects demonstrate practical engineering across Python backend development, language-model integration, retrieval-augmented generation (RAG), document processing, database-backed applications and real-time communication.
+
+> This README is a high-level portfolio overview. It intentionally excludes credentials, private datasets, proprietary prompts, internal business rules and sensitive deployment details.
 
 ---
 
-## 🛠 Tech Stack
+## Featured Projects
 
-*   **Backend**: Flask (Python 3.12+)
-*   **Real-time**: Flask-SocketIO (Eventlet)
-*   **Database**: Supabase (PostgreSQL) + Psycopg3 for migrations
-*   **AI Engine**: Google Gemini (Flash v2.5) + Sovereign vLLM/Ollama Nodes
-*   **Orchestration**: Managed RunPod GPU Pods
-*   **Security**: Flask-Talisman, Flask-WTF, Flask-Limiter
+### 1. Tax Compliance Intelligence Agent
 
----
+An AI-assisted research experience for exploring Nigerian tax information and working with tax-related documents.
 
-## 🚦 Getting Started
+**What it demonstrates**
+- Natural-language interaction with specialised tax information.
+- Document processing and context-aware retrieval.
+- AI-assisted analysis of complex information.
+- Responses designed to help users investigate relevant source material.
 
-### 1. Prerequisites
-*   Python 3.10+
-*   Supabase Project (URL + Service Role Key)
-*   Google Gemini API Key(s)
+**Engineering areas:** Python, Flask, Google Gemini, document processing, RAG, PostgreSQL and vector retrieval.
 
-### 2. Environment Setup
-Clone the repository and initialize the environment:
-```bash
-python -m venv venv
-source venv/bin/activate  # venv\Scripts\activate on Windows
-pip install -r requirements.txt
-cp .env.example .env
-```
-Edit `.env` and provide your API keys and database credentials.
+### 2. Deep Research Agent
 
-### 3. Database Migrations
-Kusmus uses a custom migration runner to ensure schema parity across environments.
-```bash
-python scripts/migrate.py
-```
+A research-oriented AI capability designed to help users investigate questions and organise information into structured outputs.
 
-### 4. Running the Application
-```bash
-python app.py
-```
-The application will be available at `http://localhost:8000`.
+**What it demonstrates**
+- Research-focused AI workflows.
+- Information synthesis and structured responses.
+- Language-model integration within a backend application.
 
----
+**Engineering areas:** Python backend engineering, LLM integration, workflow orchestration and context engineering.
 
-## 🏗 Operations & Scaling
+### 3. Market Sentinel
 
-### Database Migrations
-New schema changes should be added as `.sql` files in the `database/` directory. The migration runner will execute them in alphabetical order.
+An AI-assisted market-information capability focused on retrieving and interpreting relevant market developments.
 
-### Adding AI Personas
-New sandbox personas can be registered in `services/demo_registry.py`. Each persona requires a system instruction and a unique identifier.
+**What it demonstrates**
+- Integration with market-information sources.
+- Retrieval and processing of market-related information.
+- AI-assisted interpretation of developments.
+
+**Engineering areas:** Backend service integration, data retrieval, Python and LLM-powered analysis.
+
+### 4. Document Intelligence & RAG
+
+A reusable capability that connects language-model interactions with external document knowledge.
+
+**What it demonstrates**
+- Document extraction and processing.
+- Retrieval of relevant context for user queries.
+- Database-backed knowledge retrieval.
+- Grounding AI interactions in supplied information.
+
+**Engineering areas:** Embeddings, vector retrieval, PostgreSQL/Supabase, document processing and LLM integration.
 
 ---
 
-## 🔒 Security Audit
-The platform undergoes regular automated hardening. Current security features include:
-*   **SRRF Protection**: Validated outbound requests for Sovereign Nodes.
-*   **CSRF Enforcement**: All state-changing actions are tokenized.
-*   **Information Sanitization**: Production error handlers strip tracebacks to prevent reconnaissance.
-*   **Secure Headers**: Strict CSP policy enforced via Talisman.
+## Engineering Capabilities
+
+| Area | Experience demonstrated |
+|---|---|
+| Backend engineering | Python and Flask application development |
+| API development | Backend endpoints for application features |
+| AI integration | Google Gemini and LLM-powered workflows |
+| Agentic systems | Specialised AI experiences for distinct tasks |
+| RAG | Retrieval-augmented document question answering |
+| Data layer | PostgreSQL and Supabase integration |
+| Document processing | PDF extraction and AI-assisted document analysis |
+| Real-time applications | Flask-SocketIO communication |
+
+## Technology Stack
+
+- **Language:** Python
+- **Backend framework:** Flask
+- **AI integration:** Google Gemini
+- **Database and backend services:** PostgreSQL, Supabase
+- **Retrieval:** Vector search / pgvector
+- **Document processing:** PyPDF2
+- **Real-time communication:** Flask-SocketIO
+- **Version control:** Git and GitHub
 
 ---
 
-## 📜 License
-Internal Enterprise Use Only. (C) 2026 Kusmus AI Systems.
+## Engineering Philosophy
+
+**Practical problem-solving** — Build around identifiable user needs, not technology for its own sake.
+
+**Human augmentation** — Develop AI companions that support human judgement and professional work.
+
+**Responsible information handling** — Treat credentials, customer information and proprietary implementation details as protected assets.
+
+**Continuous experimentation** — Evaluate models and engineering approaches against real product requirements.
+
+---
+
+## Research Direction: Private & Local AI
+
+Kusmus also explores private, locally executed AI experiences through **Kusmus Sovereign AI**. This work investigates how capable AI systems can become more accessible while reducing dependence on continuous cloud connectivity.
+
+Areas of exploration include:
+- Local language-model inference.
+- Offline-first AI experiences.
+- Mobile AI execution.
+- Private knowledge retrieval.
+- Resource-efficient deployment.
+
+---
+
+## About Kusmus
+
+**Kusmus Communications Nigeria Limited** works across software engineering, technology training and private intelligence systems.
+
+Our guiding philosophy:
+
+*Fronting humanity's evolution to hybrid intelligence.*
+
+- Website: [kusmus.org](https://kusmus.org)
+- GitHub: [github.com/pwoprurho](https://github.com/pwoprurho)
+- This repository: [kusmus-v1-backend](https://github.com/pwoprurho/kusmus-v1-backend)
+
+---
+
+## Portfolio Scope & Disclosure
+
+This README describes selected product capabilities and engineering areas at a high level. It is not a complete technical specification, security assessment or independent performance benchmark. Product descriptions should not be interpreted as claims of commercial adoption or measured business outcomes.
+
+Implementation details, credentials, customer data, private datasets and proprietary business logic are deliberately not published here.
+
+---
+
+**Kusmus AI**  
+*Applied AI. Practical engineering. Human-centred intelligence.*
