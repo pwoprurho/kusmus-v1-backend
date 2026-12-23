@@ -1,88 +1,71 @@
 # Kusmus AI — Applied AI & Intelligent Systems
 
-**Building practical AI systems that help people investigate information, understand complex documents and make better-informed decisions.**
+**Fronting humanity's evolution to hybrid intelligence.**
 
-Kusmus AI is an applied AI engineering initiative within **Kusmus Communications Nigeria Limited**. This repository contains selected backend work supporting AI-powered research, document intelligence and market-information workflows.
+Kusmus AI is developed within **Kusmus Communications Nigeria Limited**. Its current product direction is a private, offline-first, mobile AI experience built around human augmentation, user control and resource-efficient local intelligence.
 
-The projects demonstrate practical engineering across Python backend development, language-model integration, retrieval-augmented generation (RAG), document processing, database-backed applications and real-time communication.
-
-> This README is a high-level portfolio overview. It intentionally excludes credentials, private datasets, proprietary prompts, internal business rules and sensitive deployment details.
+> **Repository status:** This repository contains selected work from an earlier backend stage of Kusmus. It is a historical/public backend snapshot, not a complete or authoritative representation of the current Android application. Some integrations and components described in older files have since been removed. See [docs/current-product-state.md](docs/current-product-state.md) for the confirmed current product direction.
 
 ---
 
-## Featured Projects
+## Current Product Direction
 
-### 1. Tax Compliance Intelligence Agent
+The current workstation implementation differs from parts of the older backend architecture:
+
+- Federated Hive has been removed.
+- Speech-to-text (STT) has been removed.
+- Third-party hosted model/API integrations have been removed.
+- Cloud compute, where used, is intended to run on infrastructure controlled and self-hosted by the user.
+- The Python execution server has been sandboxed.
+- Long conversation histories were previously constrained on-device because of computational and latency costs; this was a resource-management trade-off rather than a deliberate omission of conversational continuity.
+
+Kusmus is also investigating more efficient local inference. GGUF-compatible runtime support is a research direction, not a claim that a custom Kusmus inference engine has already been built or validated.
+
+---
+
+## Selected Backend Work in This Repository
+
+The following projects describe capabilities represented in this repository's earlier backend work. Their presence here should not be taken as proof that every component or integration remains active in the current Android product.
+
+### Tax Compliance Intelligence Agent
 
 An AI-assisted research experience for exploring Nigerian tax information and working with tax-related documents.
 
-**What it demonstrates**
-- Natural-language interaction with specialised tax information.
-- Document processing and context-aware retrieval.
-- AI-assisted analysis of complex information.
-- Responses designed to help users investigate relevant source material.
+**Engineering areas represented:** Python, Flask, document processing, retrieval-augmented generation (RAG), PostgreSQL and vector retrieval.
 
-**Engineering areas:** Python, Flask, Google Gemini, document processing, RAG, PostgreSQL and vector retrieval.
+### Deep Research Agent
 
-### 2. Deep Research Agent
+A research-oriented AI capability designed to help investigate questions and organise information into structured outputs.
 
-A research-oriented AI capability designed to help users investigate questions and organise information into structured outputs.
+**Engineering areas represented:** Python backend engineering, language-model integration, workflow orchestration and context engineering.
 
-**What it demonstrates**
-- Research-focused AI workflows.
-- Information synthesis and structured responses.
-- Language-model integration within a backend application.
-
-**Engineering areas:** Python backend engineering, LLM integration, workflow orchestration and context engineering.
-
-### 3. Market Sentinel
+### Market Sentinel
 
 An AI-assisted market-information capability focused on retrieving and interpreting relevant market developments.
 
-**What it demonstrates**
-- Integration with market-information sources.
-- Retrieval and processing of market-related information.
-- AI-assisted interpretation of developments.
+**Engineering areas represented:** Backend service integration, data retrieval, Python and AI-assisted analysis.
 
-**Engineering areas:** Backend service integration, data retrieval, Python and LLM-powered analysis.
+### Document Intelligence & RAG
 
-### 4. Document Intelligence & RAG
+A document knowledge capability covering extraction, retrieval and context-grounded question answering.
 
-A reusable capability that connects language-model interactions with external document knowledge.
-
-**What it demonstrates**
-- Document extraction and processing.
-- Retrieval of relevant context for user queries.
-- Database-backed knowledge retrieval.
-- Grounding AI interactions in supplied information.
-
-**Engineering areas:** Embeddings, vector retrieval, PostgreSQL/Supabase, document processing and LLM integration.
+**Engineering areas represented:** Embeddings, vector retrieval, PostgreSQL/Supabase and document processing.
 
 ---
 
-## Engineering Capabilities
+## Engineering Experience Represented
 
-| Area | Experience demonstrated |
+| Area | Technologies / capabilities |
 |---|---|
-| Backend engineering | Python and Flask application development |
-| API development | Backend endpoints for application features |
-| AI integration | Google Gemini and LLM-powered workflows |
-| Agentic systems | Specialised AI experiences for distinct tasks |
+| Backend engineering | Python and Flask |
+| API development | Backend endpoints and service integration |
+| Agentic systems | Task-oriented AI workflows |
 | RAG | Retrieval-augmented document question answering |
-| Data layer | PostgreSQL and Supabase integration |
-| Document processing | PDF extraction and AI-assisted document analysis |
-| Real-time applications | Flask-SocketIO communication |
+| Data layer | PostgreSQL and Supabase |
+| Document processing | PDF extraction and document analysis |
+| Real-time applications | Flask-SocketIO in the earlier backend |
 
-## Technology Stack
-
-- **Language:** Python
-- **Backend framework:** Flask
-- **AI integration:** Google Gemini
-- **Database and backend services:** PostgreSQL, Supabase
-- **Retrieval:** Vector search / pgvector
-- **Document processing:** PyPDF2
-- **Real-time communication:** Flask-SocketIO
-- **Version control:** Git and GitHub
+Older files may reference integrations such as Google Gemini. Those references describe the historical backend snapshot and must not be interpreted as current product dependencies.
 
 ---
 
@@ -92,32 +75,36 @@ A reusable capability that connects language-model interactions with external do
 
 **Human augmentation** — Develop AI companions that support human judgement and professional work.
 
-**Responsible information handling** — Treat credentials, customer information and proprietary implementation details as protected assets.
+**Privacy and user control** — Minimise dependence on externally hosted AI services and keep infrastructure choices in users' hands.
 
-**Continuous experimentation** — Evaluate models and engineering approaches against real product requirements.
+**Resource-aware engineering** — Treat latency, memory, compute, battery use and offline reliability as first-class design constraints.
+
+**Continuous experimentation** — Evaluate models and engineering approaches against real product requirements and target hardware.
 
 ---
 
-## Research Direction: Private & Local AI
+## Research Direction
 
-Kusmus also explores private, locally executed AI experiences through **Kusmus Sovereign AI**. This work investigates how capable AI systems can become more accessible while reducing dependence on continuous cloud connectivity.
+Kusmus is exploring how capable AI systems can operate privately and locally, including:
 
-Areas of exploration include:
 - Local language-model inference.
-- Offline-first AI experiences.
-- Mobile AI execution.
+- Offline-first and mobile AI execution.
 - Private knowledge retrieval.
-- Resource-efficient deployment.
+- Agentic workflows and tool execution.
+- Efficient context and conversation management.
+- GGUF-compatible inference-runtime research.
+
+The current research framing is:
+
+**“Breaking the Intelligence Barrier: Towards Universal, Offline, Agentic Hybrid Intelligence.”**
+
+These research areas are not all claims of completed product functionality. Performance and compatibility must be validated on target devices.
 
 ---
 
 ## About Kusmus
 
 **Kusmus Communications Nigeria Limited** works across software engineering, technology training and private intelligence systems.
-
-Our guiding philosophy:
-
-*Fronting humanity's evolution to hybrid intelligence.*
 
 - Website: [kusmus.org](https://kusmus.org)
 - GitHub: [github.com/pwoprurho](https://github.com/pwoprurho)
@@ -127,9 +114,9 @@ Our guiding philosophy:
 
 ## Portfolio Scope & Disclosure
 
-This README describes selected product capabilities and engineering areas at a high level. It is not a complete technical specification, security assessment or independent performance benchmark. Product descriptions should not be interpreted as claims of commercial adoption or measured business outcomes.
+This repository is a selected public engineering snapshot, not a complete technical specification, security assessment or independent performance benchmark. It intentionally excludes credentials, private datasets, proprietary prompts, internal business rules and sensitive deployment details.
 
-Implementation details, credentials, customer data, private datasets and proprietary business logic are deliberately not published here.
+Before changing runtime behaviour, security boundaries or application architecture, verify the relevant current source files and test on the target Android device.
 
 ---
 
